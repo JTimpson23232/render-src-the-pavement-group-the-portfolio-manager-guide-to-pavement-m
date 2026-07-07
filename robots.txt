@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-pavement-group-the-portfolio-manager-guide-to-pavement-m.onrender.com/sitemap.xml
